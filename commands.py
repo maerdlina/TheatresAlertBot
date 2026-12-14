@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 
 import asyncio
@@ -42,7 +41,6 @@ def build_status_message() -> str:
     state = load_state()
 
     checked_at = format_date(state.get("checked_at"))
-
     theatre_status = state.get("theatre_status", {})
 
     lines = [
@@ -69,9 +67,13 @@ def build_status_message() -> str:
 
         if info.get("status") == "ok":
             count = info.get("events_count", 0)
-            lines.append(f"🟢 {name}: доступен, кандидатов: {count}")
+            lines.append(
+                f"🟢 {name}: доступен, кандидатов: {count}"
+            )
         else:
-            error = escape(info.get("error", "Неизвестная ошибка"))
+            error = escape(
+                info.get("error", "Неизвестная ошибка")
+            )
             lines.append(f"🔴 {name}: ошибка")
             lines.append(f"   <i>{error[:250]}</i>")
 
@@ -92,20 +94,25 @@ async def handle_command(
     chat_id: str,
 ) -> None:
 
+    logger.info(
+        "Начата обработка команды %s для chat_id=%s",
+        command,
+        chat_id,
+    )
+
     if command == "/start":
-        await notifier.send_to(
-            chat_id,
+        response = (
             "🎭 <b>Добро пожаловать в TheatreAlert!</b>\n\n"
             "Я отслеживаю афиши четырёх московских театров "
             "и сообщаю о новых постановках, датах и премьерах.\n\n"
-            + build_status_message(),
+            + build_status_message()
         )
 
+        await notifier.send_to(chat_id, response)
+
     elif command == "/status":
-        await notifier.send_to(
-            chat_id,
-            build_status_message(),
-        )
+        response = build_status_message()
+        await notifier.send_to(chat_id, response)
 
     elif command == "/check":
         await notifier.send_to(
@@ -114,39 +121,42 @@ async def handle_command(
             "Это может занять некоторое время.",
         )
 
-        try:
-            summary = await run_monitor(notifier)
+        summary = await run_monitor(notifier)
 
-            failures = summary["failed_theatres"]
+        failures = summary["failed_theatres"]
 
-            lines = [
-                "✅ <b>Проверка завершена!</b>",
+        lines = [
+            "✅ <b>Проверка завершена!</b>",
+            "",
+            f"Новые постановки: {summary['new_productions']}",
+            f"Новые даты: {summary['new_dates']}",
+            f"Премьеры: {summary['premieres']}",
+        ]
+
+        if failures:
+            lines.extend([
                 "",
-                f"Новые постановки: {summary['new_productions']}",
-                f"Новые даты: {summary['new_dates']}",
-                f"Премьеры: {summary['premieres']}",
-            ]
+                "⚠️ <b>Не удалось проверить:</b>",
+                *[
+                    f"• {escape(name)}"
+                    for name in failures
+                ],
+            ])
+        else:
+            lines.extend([
+                "",
+                "Все театры проверены успешно.",
+            ])
 
-            if failures:
-                lines.extend([
-                    "",
-                    "⚠️ <b>Не удалось проверить:</b>",
-                    *[f"• {escape(name)}" for name in failures],
-                ])
-            else:
-                lines.append("")
-                lines.append("Все театры проверены успешно.")
+        await notifier.send_to(
+            chat_id,
+            "\n".join(lines),
+        )
 
-            await notifier.send_to(chat_id, "\n".join(lines))
-
-        except Exception:
-            logger.exception("Ошибка ручной проверки")
-
-            await notifier.send_to(
-                chat_id,
-                "❌ Не удалось завершить проверку. "
-                "Посмотри логи GitHub Actions.",
-            )
+    logger.info(
+        "Команда %s успешно обработана и ответ отправлен",
+        command,
+    )
 
 
 async def main() -> None:
@@ -165,9 +175,18 @@ async def main() -> None:
 
     try:
         offset = load_update_offset()
+
+        logger.info(
+            "Начинаю получение обновлений Telegram. Offset: %s",
+            offset,
+        )
+
         updates = await notifier.get_updates(offset)
 
-        logger.info("Получено обновлений Telegram: %d", len(updates))
+        logger.info(
+            "Получено обновлений Telegram: %d",
+            len(updates),
+        )
 
         for update in updates:
             update_id = update["update_id"]
@@ -177,22 +196,77 @@ async def main() -> None:
                 message.get("chat", {}).get("id", "")
             )
 
-            # Игнорируем сообщения из других чатов.
-            if incoming_chat_id == chat_id:
-                text = (message.get("text") or "").strip()
+            incoming_text = (
+                message.get("text") or ""
+            ).strip()
 
-                if text.startswith("/"):
-                    command = text.split()[0].split("@")[0].lower()
+            logger.info(
+                "Получено сообщение: update_id=%s, "
+                "chat_id=%s, text=%r",
+                update_id,
+                incoming_chat_id,
+                incoming_text,
+            )
 
-                    if command in ("/start", "/status", "/check"):
+            try:
+                if incoming_chat_id != chat_id:
+                    logger.warning(
+                        "Сообщение проигнорировано: "
+                        "неизвестный chat_id=%s",
+                        incoming_chat_id,
+                    )
+
+                elif incoming_text.startswith("/"):
+                    command = (
+                        incoming_text
+                        .split()[0]
+                        .split("@")[0]
+                        .lower()
+                    )
+
+                    logger.info(
+                        "Распознана команда: %s",
+                        command,
+                    )
+
+                    if command in (
+                        "/start",
+                        "/status",
+                        "/check",
+                    ):
                         await handle_command(
                             command,
                             notifier,
                             incoming_chat_id,
                         )
+                    else:
+                        logger.warning(
+                            "Неизвестная команда: %s",
+                            command,
+                        )
 
-            # Сдвигаем offset, чтобы не обрабатывать сообщение повторно.
-            save_update_offset(update_id + 1)
+                else:
+                    logger.info(
+                        "Сообщение не является командой."
+                    )
+
+                # Сохраняем offset только после успешной обработки.
+                save_update_offset(update_id + 1)
+
+                logger.info(
+                    "Обновление %s успешно обработано. "
+                    "Сохранён offset=%s",
+                    update_id,
+                    update_id + 1,
+                )
+
+            except Exception:
+                logger.exception(
+                    "Ошибка обработки update_id=%s, text=%r",
+                    update_id,
+                    incoming_text,
+                )
+                raise
 
     finally:
         await notifier.close()
