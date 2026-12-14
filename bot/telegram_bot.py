@@ -26,8 +26,9 @@ class TelegramNotifier:
 
             return data.get("result")
 
+
     async def send_to(self, chat_id: str, text: str) -> None:
-        await self._request(
+        result = await self._request(
             "sendMessage",
             json={
                 "chat_id": str(chat_id),
@@ -36,6 +37,19 @@ class TelegramNotifier:
                 "disable_web_page_preview": True,
             },
         )
+
+        returned_chat_id = str(
+            result.get("chat", {}).get("id", "")
+        )
+
+        logger.info(
+            "Telegram sendMessage подтверждён: "
+            "message_id=%s, chat_id_last4=%s, text_length=%s",
+            result.get("message_id"),
+            returned_chat_id[-4:],
+            len(text),
+        )
+
 
     async def send(self, text: str) -> None:
         await self.send_to(self.chat_id, text)
