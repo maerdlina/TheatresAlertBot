@@ -1,0 +1,804 @@
+{
+  "initialized": true,
+  "theatres": {
+    "novaya_opera": {
+      "2e0d1bdd1f6e10c44387": {
+        "title": "Спектакли",
+        "url": "https://novayaopera.ru/plays/",
+        "dates": [],
+        "premiere": false
+      },
+      "136be9f5d83d9b1e23bd": {
+        "title": "Опера",
+        "url": "https://novayaopera.ru/plays/opera/",
+        "dates": [],
+        "premiere": false
+      },
+      "8057468d0b9933808e07": {
+        "title": "Балет",
+        "url": "https://novayaopera.ru/plays/balet/",
+        "dates": [],
+        "premiere": false
+      },
+      "c1807437a953a5f7e30d": {
+        "title": "Концерт",
+        "url": "https://novayaopera.ru/plays/concert/",
+        "dates": [],
+        "premiere": false
+      },
+      "2b3bce4a91d632e296c6": {
+        "title": "Архив",
+        "url": "https://novayaopera.ru/plays/archive/",
+        "dates": [],
+        "premiere": false
+      },
+      "f28a8f5bcc295753596e": {
+        "title": "Абонементы",
+        "url": "https://novayaopera.ru/abonementy/",
+        "dates": [],
+        "premiere": false
+      },
+      "184c5229cd06bb35b5b6": {
+        "title": "Опера",
+        "url": "https://novayaopera.ru/abonementy/#tab=season-pass-category-opera",
+        "dates": [],
+        "premiere": false
+      },
+      "ae88c5c9c025c3383a22": {
+        "title": "Балет",
+        "url": "https://novayaopera.ru/abonementy/#tab=season-pass-category-balet",
+        "dates": [],
+        "premiere": false
+      },
+      "e0cf3f15802fb5857df7": {
+        "title": "Концерт",
+        "url": "https://novayaopera.ru/abonementy/#tab=season-pass-category-kontsert",
+        "dates": [],
+        "premiere": false
+      },
+      "b7eb5c490f0caf66688d": {
+        "title": "ОКНО",
+        "url": "https://novayaopera.ru/abonementy/#tab=season-pass-category-okno",
+        "dates": [],
+        "premiere": false
+      },
+      "4c887aa7a0f4e9138bd6": {
+        "title": "Лица театра",
+        "url": "https://novayaopera.ru/theatre-people/",
+        "dates": [],
+        "premiere": false
+      },
+      "abf80ed871adbec8d6f8": {
+        "title": "Дирижеры",
+        "url": "https://novayaopera.ru/theatre-people/dirizhery/",
+        "dates": [],
+        "premiere": false
+      },
+      "cd643dde49972dc9974d": {
+        "title": "Опера",
+        "url": "https://novayaopera.ru/theatre-people/opera/",
+        "dates": [],
+        "premiere": false
+      },
+      "6f241f88d6379d7bf9fa": {
+        "title": "Балет Москва",
+        "url": "https://novayaopera.ru/theatre-people/balet-moskva/",
+        "dates": [],
+        "premiere": false
+      },
+      "7e5453402ad3e93a79e7": {
+        "title": "Оркестр",
+        "url": "https://novayaopera.ru/theatre-people/orkestr/",
+        "dates": [],
+        "premiere": false
+      },
+      "bc043403bb0fe0ad5d28": {
+        "title": "Хор",
+        "url": "https://novayaopera.ru/theatre-people/khor/",
+        "dates": [],
+        "premiere": false
+      },
+      "f19b3ea212d9acd98384": {
+        "title": "Режиссеры",
+        "url": "https://novayaopera.ru/theatre-people/rezhissery/",
+        "dates": [],
+        "premiere": false
+      },
+      "3dc1521889c34597863e": {
+        "title": "Хореографы",
+        "url": "https://novayaopera.ru/theatre-people/khoreografy/",
+        "dates": [],
+        "premiere": false
+      },
+      "090b3cab6e1124a9e13d": {
+        "title": "Художники",
+        "url": "https://novayaopera.ru/theatre-people/khudozhniki/",
+        "dates": [],
+        "premiere": false
+      },
+      "040998aaffa4e2eb0b51": {
+        "title": "Композиторы",
+        "url": "https://novayaopera.ru/theatre-people/kompozitory/",
+        "dates": [],
+        "premiere": false
+      },
+      "5f82925230d683d6d417": {
+        "title": "Авторы либретто",
+        "url": "https://novayaopera.ru/theatre-people/avtory-libretto/",
+        "dates": [],
+        "premiere": false
+      },
+      "125c2ad0e93ac34906d0": {
+        "title": "Ведущие",
+        "url": "https://novayaopera.ru/theatre-people/vedushchie/",
+        "dates": [],
+        "premiere": false
+      },
+      "2f6604c18635bb18375a": {
+        "title": "Дирекция и администрация",
+        "url": "https://novayaopera.ru/theatre-people/direktsiya-i-administratsiya/",
+        "dates": [],
+        "premiere": false
+      },
+      "ce4668365fbe1dcf2b8a": {
+        "title": "выбрать дату",
+        "url": "https://novayaopera.ru/playbill/",
+        "dates": [],
+        "premiere": true
+      },
+      "e30c03558e14d7250081": {
+        "title": "фильтр",
+        "url": "https://novayaopera.ru/playbill/",
+        "dates": [],
+        "premiere": true
+      },
+      "825ff09845f821994613": {
+        "title": "В.А. Моцарт Волшебная флейта Опера в концертном исполнении 2 часа 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/volshebnaya-fleyta/",
+        "dates": [],
+        "premiere": false
+      },
+      "5ecb2a893f0f8863f528": {
+        "title": "Состав",
+        "url": "https://novayaopera.ru/playbill/",
+        "dates": [],
+        "premiere": false
+      },
+      "a238f22da153514849aa": {
+        "title": "Р. Вагнер Тристан и Изольда Музыкальная драма в трех действиях 4 часа 40 минут (с двумя антрактами)",
+        "url": "https://novayaopera.ru/plays/opera/tristan-i-izolda/",
+        "dates": [],
+        "premiere": false
+      },
+      "09239ef6fa1724277c27": {
+        "title": "Дж. Россини Севильский цирюльник Комическая опера в двух действиях 2 часа 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/sevilskiy-tsiryulnik/",
+        "dates": [],
+        "premiere": false
+      },
+      "e7e3efdd8cf87e019d26": {
+        "title": "Щелкунчик. Несказка Танцевальный спектакль на музыку П.И. Чайковского 2 часа (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/balet/shchelkunchik-neskazka/",
+        "dates": [],
+        "premiere": false
+      },
+      "975e1ebd6d6a6d6dd220": {
+        "title": "А. Адан Почтальон из Лонжюмо Комическая опера в двух действиях 2 часа 30 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/pochtalon-iz-lonzhyumo/",
+        "dates": [],
+        "premiere": false
+      },
+      "dacfd9a2dbebd7c79d65": {
+        "title": "Травиата Спектакль по опере Дж. Верди в двух действиях Продолжительность 2 часа 10 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/traviata/",
+        "dates": [],
+        "premiere": false
+      },
+      "96976225163cd9ffeb29": {
+        "title": "М.С. Вайнберг Портрет Мистическая драма в двух действиях",
+        "url": "https://novayaopera.ru/plays/opera/portret/",
+        "dates": [],
+        "premiere": true
+      },
+      "e68cebda80e5846e74c4": {
+        "title": "Баядерка. Превращение Спектакль Екатеринбургского театра современной хореографии «Провинциальные танцы» 1 час без антракта",
+        "url": "https://novayaopera.ru/plays/balet/bayaderka-prevrashchenie/",
+        "dates": [],
+        "premiere": true
+      },
+      "aeb98da537976f1bbfa2": {
+        "title": "Н. Хрущёва Кармен в моей голове Танцевальный спектакль 1 час без антракта",
+        "url": "https://novayaopera.ru/plays/balet/karmen-v-moey-golove/",
+        "dates": [],
+        "premiere": false
+      },
+      "34ef88d203cad71c9fb4": {
+        "title": "М.П. Мусоргский Борис Годунов Музыкальная драма в двух частях 2 часа 40 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/boris-godunov/",
+        "dates": [],
+        "premiere": false
+      },
+      "4696d9208353560cd14a": {
+        "title": "Дж. Верди Аида Опера в концертном исполнении 3 часа (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/aida/",
+        "dates": [],
+        "premiere": false
+      },
+      "5484cfdeb805b4d7f913": {
+        "title": "Г. Андрианов Странная история доктора Джекила и мистера Хайда Балет 1 час 45 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/balet/strannaya-istoriya-doktora-dzhekila-i-mistera-khayda/",
+        "dates": [],
+        "premiere": true
+      },
+      "0ffd5ba62297fca17f37": {
+        "title": "Дж. Пуччини Мадам Баттерфляй Опера в двух действиях 2 часа 40 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/madam-batterflyay/",
+        "dates": [],
+        "premiere": false
+      },
+      "601550b7cd6b72e28bbc": {
+        "title": "А.П. Бородин Князь Игорь Опера в двух действиях 3 часа 10 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/knyaz-igor/",
+        "dates": [],
+        "premiere": false
+      },
+      "8d189dc7035866dd247b": {
+        "title": "БАЛЕТ МОСКВА. РАКУРСЫ 3 Лаборатория современного танца 1 час 40 минут (без антракта)",
+        "url": "https://novayaopera.ru/plays/balet/balet-moskva-rakursy-3/",
+        "dates": [],
+        "premiere": true
+      },
+      "b56afb6ca0ff12b62685": {
+        "title": "Ж. Бизе Кармен Музыкальная драма в двух действиях 3 часа 20 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/karmen/",
+        "dates": [],
+        "premiere": false
+      },
+      "a2f89284a16d0cfae61b": {
+        "title": "С. Барбер Ванесса Опера в двух действиях 2 часа 30 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/vanessa/",
+        "dates": [],
+        "premiere": false
+      },
+      "e3e264f274a8391ad65f": {
+        "title": "Дж. Верди Риголетто Опера в трех действиях 3 часа 5 минут (с двумя антрактами)",
+        "url": "https://novayaopera.ru/plays/opera/rigoletto/",
+        "dates": [],
+        "premiere": false
+      },
+      "3dd7a3ab55b9f60e6959": {
+        "title": "Дж. Верди Макбет Опера в концертном исполнении",
+        "url": "https://novayaopera.ru/plays/opera/makbet/",
+        "dates": [],
+        "premiere": true
+      },
+      "cf66ca4657bb2b72883a": {
+        "title": "Ш. Гуно Фауст Опера в трех действиях 3 часа 30 минут (с двумя антрактами)",
+        "url": "https://novayaopera.ru/plays/opera/faust/",
+        "dates": [],
+        "premiere": false
+      },
+      "239bc76b9062a5af37c5": {
+        "title": "Якопо Годани / Эяль Дадон Вечер спектаклей современного танца 1 час 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/balet/yakopo-godani-eyal-dadon/",
+        "dates": [],
+        "premiere": true
+      },
+      "b976ff53dd7bbe6e31d2": {
+        "title": "Г. Доницетти Лючия ди Ламмермур Опера в двух действиях Продолжительность 2 часа 30 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/lyuchiya-di-lammermur/",
+        "dates": [],
+        "premiere": false
+      },
+      "aaac6f8394c6699bc18e": {
+        "title": "Нелюбовь Спектакль камерного хора 1 час (без антракта)",
+        "url": "https://novayaopera.ru/plays/concert/nelyubov/",
+        "dates": [],
+        "premiere": true
+      },
+      "dc84bebbec44b041ad57": {
+        "title": "Н.А. Римский-Корсаков Царская невеста Опера в двух действиях 2 часа 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/tsarskaya-nevesta-2026/",
+        "dates": [],
+        "premiere": false
+      },
+      "04c375af22a13a2a2f81": {
+        "title": "Забронировать столик в буфете",
+        "url": "https://novayaopera.ru/buffet",
+        "dates": [
+          "02-02"
+        ],
+        "premiere": false
+      }
+    },
+    "maly": {
+      "4de49ae6bddd83c01b9c": {
+        "title": "Гастроли",
+        "url": "https://www.maly.ru/pages?name=events",
+        "dates": [],
+        "premiere": false
+      },
+      "9df81061ff757b97efa6": {
+        "title": "Афиша",
+        "url": "https://www.maly.ru/afisha",
+        "dates": [
+          "14 ДЕКАБРЯ",
+          "15 декабря 2026",
+          "16 декабря 2026",
+          "17 декабря 2026",
+          "18 декабря 2026",
+          "19 декабря 2026",
+          "20 декабря 2026",
+          "22 декабря 2026",
+          "23 декабря 2026",
+          "24 декабря 2026",
+          "25 декабря 2026",
+          "26 декабря 2026",
+          "27 декабря 2026",
+          "28 декабря 2026",
+          "29 декабря 2026",
+          "30 декабря 2026",
+          "31 декабря 2026"
+        ],
+        "premiere": true
+      },
+      "dd684ff8bf134748efc0": {
+        "title": "Гастроли в 2026 году",
+        "url": "https://www.maly.ru/spectacle/tours?year=2026",
+        "dates": [],
+        "premiere": false
+      },
+      "cefcb5a48fe239d2e9f2": {
+        "title": "ГОРЕ ОТ УМА",
+        "url": "https://www.maly.ru/spectacle/view?name=goreotuma",
+        "dates": [],
+        "premiere": false
+      },
+      "2e7b9267c42747d1e536": {
+        "title": "ВИШНЁВЫЙ САД А.П. Чехов",
+        "url": "https://www.maly.ru/spectacle/view?name=cherry",
+        "dates": [],
+        "premiere": false
+      },
+      "7e19194f76638192a8a5": {
+        "title": "КРОТКАЯ Ф.М. Достоевский",
+        "url": "https://www.maly.ru/spectacle/view?name=krotkaya",
+        "dates": [],
+        "premiere": false
+      },
+      "f26512217cc4f01655ac": {
+        "title": "ИГРОК Ф.М. Достоевский",
+        "url": "https://www.maly.ru/spectacle/view?name=igrok",
+        "dates": [],
+        "premiere": true
+      },
+      "81d4fe3a77483c367e20": {
+        "title": "НОЧЬ НЕЖНА. ДИК И НИКОЛЬ",
+        "url": "https://www.maly.ru/spectacle/view?name=noch_nezhna",
+        "dates": [],
+        "premiere": false
+      },
+      "2c6f6906a9ef82fb1384": {
+        "title": "«А.И.СУМБАТОВ-ЮЖИН И ТЕАТР ЕГО ВРЕМЕНИ» (экскурсия по Мемориальной квартире)",
+        "url": "https://www.maly.ru/spectacle/view?name=yuzhin-museum",
+        "dates": [],
+        "premiere": false
+      },
+      "65f54f7853fc306902c1": {
+        "title": "АННА КАРЕНИНА",
+        "url": "https://www.maly.ru/spectacle/view?name=annakarenina",
+        "dates": [],
+        "premiere": false
+      },
+      "454ad0e6a09c1ff5e29a": {
+        "title": "СВЕТИТ, ДА НЕ ГРЕЕТ",
+        "url": "https://www.maly.ru/spectacle/view?name=svetitdanegreet",
+        "dates": [],
+        "premiere": false
+      },
+      "56e2f735e8e658efc1c9": {
+        "title": "БЕЗЗАБОТНЫЕ С. Цвейг",
+        "url": "https://www.maly.ru/spectacle/view?name=bezzabotnye",
+        "dates": [],
+        "premiere": true
+      },
+      "9aaef37f0d68503b3548": {
+        "title": "ВОЛКИ И ОВЦЫ",
+        "url": "https://www.maly.ru/spectacle/view?name=wolves",
+        "dates": [],
+        "premiere": false
+      },
+      "00e0bd7418b1ed60d033": {
+        "title": "РАССТРОЕННАЯ СЕМЬЯ",
+        "url": "https://www.maly.ru/spectacle/view?name=rasstroyennayasemia",
+        "dates": [],
+        "premiere": false
+      },
+      "8035d51b801c1a483e65": {
+        "title": "КАПИТАНСКАЯ ДОЧКА",
+        "url": "https://www.maly.ru/spectacle/view?name=kapitanskayadochka",
+        "dates": [],
+        "premiere": false
+      },
+      "c3436014c4e0f024c9b7": {
+        "title": "ЗАЩИТА ЛУЖИНА",
+        "url": "https://www.maly.ru/spectacle/view?name=zashchita-luzhina",
+        "dates": [],
+        "premiere": false
+      },
+      "f352ba689fe74efe10dc": {
+        "title": "14 ДЕКАБРЯ",
+        "url": "https://www.maly.ru/spectacle/view?name=14dekabrya",
+        "dates": [
+          "14 ДЕКАБРЯ"
+        ],
+        "premiere": false
+      },
+      "9da89ef3583b9a6ca5f6": {
+        "title": "БУРАТИНО А.Н. Толстой",
+        "url": "https://www.maly.ru/spectacle/view?name=buratino",
+        "dates": [],
+        "premiere": false
+      },
+      "9aaa15bbf560199a7f0b": {
+        "title": "ЖЕНИТЬБА Н.В. Гоголь",
+        "url": "https://www.maly.ru/spectacle/view?name=zhenitba",
+        "dates": [],
+        "premiere": false
+      },
+      "8140f50fad099ab3928e": {
+        "title": "Творческий вечер народной артистки России Елены Харитоновой",
+        "url": "https://www.maly.ru/spectacle/view?name=haritonova",
+        "dates": [],
+        "premiere": false
+      },
+      "b94a833d034df73609a7": {
+        "title": "СВАДЬБА КРЕЧИНСКОГО",
+        "url": "https://www.maly.ru/spectacle/view?name=krechinskiy",
+        "dates": [],
+        "premiere": false
+      },
+      "14c7a29c9709d1e565e5": {
+        "title": "ВОСЕМЬ ЛЮБЯЩИХ ЖЕНЩИН",
+        "url": "https://www.maly.ru/spectacle/view?name=eightwomen",
+        "dates": [],
+        "premiere": false
+      },
+      "c27a03f21d39df730b5d": {
+        "title": "СОБАЧЬЕ СЕРДЦЕ",
+        "url": "https://www.maly.ru/spectacle/view?name=sobachjeserdce",
+        "dates": [],
+        "premiere": false
+      },
+      "56630c5fedbc7f95998b": {
+        "title": "ТАЙНЫ МАДРИДСКОГО ДВОРА",
+        "url": "https://www.maly.ru/spectacle/view?name=madridsecret",
+        "dates": [],
+        "premiere": false
+      },
+      "133e26480cab1a2412ae": {
+        "title": "ПЕСОЧНЫЙ ЧЕЛОВЕК",
+        "url": "https://www.maly.ru/spectacle/view?name=sandman",
+        "dates": [],
+        "premiere": false
+      },
+      "1a8d71e93d2298de00dc": {
+        "title": "ГОСПОДА ГОЛОВЛЁВЫ",
+        "url": "https://www.maly.ru/spectacle/view?name=golovlyov_family",
+        "dates": [],
+        "premiere": false
+      },
+      "dfb4450b91e0d6f1f211": {
+        "title": "ИГРОКИ Н.В. Гоголь",
+        "url": "https://www.maly.ru/spectacle/view?name=igroki",
+        "dates": [],
+        "premiere": false
+      },
+      "d06ec470d0b35238bf60": {
+        "title": "БЕЛАЯ ГВАРДИЯ",
+        "url": "https://www.maly.ru/spectacle/view?name=belaya-gvardiya",
+        "dates": [],
+        "premiere": false
+      },
+      "c7143fcc3e56a48f2f9e": {
+        "title": "ТАРТЮФ Ж.Б. Мольер",
+        "url": "https://www.maly.ru/spectacle/view?name=tartuf+",
+        "dates": [],
+        "premiere": false
+      },
+      "fb40a91f79877c4dc9e6": {
+        "title": "В ПОИСКАХ ВЕСНЫ",
+        "url": "https://www.maly.ru/spectacle/view?name=vpoiskahvesny",
+        "dates": [
+          "26 декабря 2026"
+        ],
+        "premiere": false
+      },
+      "7a9cf9810b8cb27783bc": {
+        "title": "ПОДСНЕЖНИКИ ДЛЯ КОРОЛЕВЫ",
+        "url": "https://www.maly.ru/spectacle/view?name=12mesyacev",
+        "dates": [],
+        "premiere": false
+      },
+      "82fed5c2a801774e9b76": {
+        "title": "НЕДОРОСЛЬ Д.И. Фонвизин",
+        "url": "https://www.maly.ru/spectacle/view?name=nedorosl",
+        "dates": [],
+        "premiere": false
+      },
+      "82b219da6e9ef8fb1f2f": {
+        "title": "ФИЗИКИ Ф. Дюрренматт",
+        "url": "https://www.maly.ru/spectacle/view?name=fiziki",
+        "dates": [],
+        "premiere": false
+      },
+      "1a124127ee1939718982": {
+        "title": "МЕТЕЛЬ А.С. Пушкин",
+        "url": "https://www.maly.ru/spectacle/view?name=metel",
+        "dates": [],
+        "premiere": false
+      },
+      "9615782caf2e460c905f": {
+        "title": "ЖЕНИТЬБА БАЛЬЗАМИНОВА",
+        "url": "https://www.maly.ru/spectacle/view?name=balzaminov",
+        "dates": [],
+        "premiere": false
+      },
+      "70f4f8a0f3174df566e8": {
+        "title": "ЛЕВ ГУРЫЧ СИНИЧКИН, ИЛИ ПРОВИНЦИАЛЬНАЯ ДЕБЮТАНТКА",
+        "url": "https://www.maly.ru/spectacle/view?name=gurych",
+        "dates": [],
+        "premiere": false
+      },
+      "5a032aa0c26dc3ac800f": {
+        "title": "В ЧУЖОМ ПИРУ ПОХМЕЛЬЕ",
+        "url": "https://www.maly.ru/spectacle/view?name=vchuzhompirupohmelye",
+        "dates": [],
+        "premiere": false
+      },
+      "1c1a66773a4e0bb3211c": {
+        "title": "БРОДСКИЙ. ХОРЕОДРАМА",
+        "url": "https://www.maly.ru/spectacle/view?name=brodsky",
+        "dates": [],
+        "premiere": false
+      },
+      "24fc7ff53d14dd596134": {
+        "title": "МАЛЕНЬКИЕ ТРАГЕДИИ",
+        "url": "https://www.maly.ru/spectacle/view?name=malenkietragedii",
+        "dates": [],
+        "premiere": false
+      },
+      "43afb0fa62753c54ee06": {
+        "title": "ВЕСЬМА ОСТРОУМНАЯ И ПРЕВЕСЁЛАЯ КОМЕДИЯ О ВИНДЗОРСКИХ ЖЁНУШКАХ",
+        "url": "https://www.maly.ru/spectacle/view?name=merry+wives+of+Windsor",
+        "dates": [],
+        "premiere": false
+      },
+      "f7dfe53b51923515246b": {
+        "title": "БЕСПРИДАННИЦА",
+        "url": "https://www.maly.ru/spectacle/view?name=01bespridannica",
+        "dates": [],
+        "premiere": false
+      },
+      "5b986dc44bdee8a6f2bf": {
+        "title": "СКАЗКА О ЦАРЕ САЛТАНЕ",
+        "url": "https://www.maly.ru/spectacle/view?name=saltan_new",
+        "dates": [],
+        "premiere": false
+      },
+      "cfd407ce87484453fd89": {
+        "title": "СНЕЖНАЯ КОРОЛЕВА",
+        "url": "https://www.maly.ru/spectacle/view?name=snowqueen",
+        "dates": [],
+        "premiere": false
+      },
+      "f970c460367c2b6cc65c": {
+        "title": "Афиша",
+        "url": "https://www.maly.ru/afisha-month",
+        "dates": [
+          "14 ДЕКАБРЯ",
+          "15 декабря 2026",
+          "16 декабря 2026",
+          "17 декабря 2026",
+          "18 декабря 2026",
+          "19 декабря 2026",
+          "20 декабря 2026",
+          "22 декабря 2026",
+          "23 декабря 2026",
+          "24 декабря 2026",
+          "25 декабря 2026",
+          "26 декабря 2026",
+          "27 декабря 2026",
+          "28 декабря 2026",
+          "29 декабря 2026",
+          "30 декабря 2026",
+          "31 декабря 2026"
+        ],
+        "premiere": true
+      },
+      "003c6a98aa6bc8f90221": {
+        "title": "Билеты",
+        "url": "https://www.maly.ru/checkout/select-performance",
+        "dates": [],
+        "premiere": false
+      }
+    },
+    "operetta": {
+      "ac91bea5d14f213c97d0": {
+        "title": "ГРАФ ОРЛОВ",
+        "url": "https://mosoperetta.ru/repertuar/graf-orlov1/",
+        "dates": [
+          "16 Декабря 2026"
+        ],
+        "premiere": false
+      },
+      "efd173029ab02f800de9": {
+        "title": "Состав",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5068&title=%D0%92%D0%A1%D0%95+%D0%94%D0%95%D0%9B%D0%9E+%D0%92+%D0%A8%D0%9B%D0%AF%D0%9F%D0%9A%D0%95",
+        "dates": [
+          "19 Декабря 2026"
+        ],
+        "premiere": false
+      },
+      "a9022972642591f48367": {
+        "title": "ВСЕ ДЕЛО В ШЛЯПКЕ",
+        "url": "https://mosoperetta.ru/repertuar/vse-delo-v-shlyapke/",
+        "dates": [
+          "19 Декабря 2026"
+        ],
+        "premiere": false
+      },
+      "40b3a595c682c11d972f": {
+        "title": "Ближайшие спектакли:",
+        "url": "https://mosoperetta.ru/",
+        "dates": [
+          "03.01.2027",
+          "04.01.2027",
+          "07.01.2027",
+          "08.01.2027",
+          "10.01.2027",
+          "15 Декабря 2026",
+          "16 Декабря 2026",
+          "18 Декабря 2026",
+          "19 Декабря 2026"
+        ],
+        "premiere": false
+      },
+      "cb57e62697844e8dd1ed": {
+        "title": "04.01.2027 14:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5021&title=%D0%9A%D0%9D%D0%AF%D0%97%D0%AC+%D0%A1%D0%95%D0%A0%D0%95%D0%91%D0%A0%D0%AF%D0%9D%D0%AB%D0%99",
+        "dates": [
+          "04.01.2027"
+        ],
+        "premiere": false
+      },
+      "f1ce7549acc32bf59b7d": {
+        "title": "КНЯЗЬ СЕРЕБРЯНЫЙ",
+        "url": "https://mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
+        "dates": [
+          "04.01.2027"
+        ],
+        "premiere": false
+      },
+      "7db2044eb783c3ba447a": {
+        "title": "07.01.2027 19:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5028&title=%D0%9B%D0%95%D0%A2%D0%A3%D0%A7%D0%90%D0%AF+%D0%9C%D0%AB%D0%A8%D0%AC",
+        "dates": [
+          "07.01.2027"
+        ],
+        "premiere": false
+      },
+      "530d446c0e4e9e339512": {
+        "title": "ЛЕТУЧАЯ МЫШЬ",
+        "url": "https://mosoperetta.ru/repertuar/letuchaya-mysh-2/",
+        "dates": [
+          "07.01.2027"
+        ],
+        "premiere": false
+      },
+      "733d17d764fe910f5bcf": {
+        "title": "08.01.2027 14:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5029&title=%D0%94%D0%96%D0%95%D0%99%D0%9D+%D0%AD%D0%99%D0%A0",
+        "dates": [
+          "08.01.2027"
+        ],
+        "premiere": false
+      },
+      "e108b02ed407e29e2f8f": {
+        "title": "ДЖЕЙН ЭЙР",
+        "url": "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
+        "dates": [
+          "08.01.2027"
+        ],
+        "premiere": false
+      },
+      "30e16c4ceadf9a38ea3a": {
+        "title": "10.01.2027 18:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5033&title=%D0%A1%D0%95%D0%A0%D0%94%D0%A6%D0%95+%D0%A4%D0%A0%D0%90%D0%9D%D0%9A%D0%95%D0%9D%D0%A8%D0%A2%D0%95%D0%99%D0%9D%D0%90",
+        "dates": [
+          "10.01.2027"
+        ],
+        "premiere": false
+      },
+      "ac288ca9978d4d5bc5c4": {
+        "title": "СЕРДЦЕ ФРАНКЕНШТЕЙНА",
+        "url": "https://mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
+        "dates": [
+          "10.01.2027"
+        ],
+        "premiere": false
+      },
+      "fc145fb944683322f8f8": {
+        "title": "03.01.2027 18:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5037&title=%D0%92%D0%95%D0%A1%D0%95%D0%9B%D0%90%D0%AF+%D0%92%D0%94%D0%9E%D0%92%D0%90",
+        "dates": [
+          "03.01.2027"
+        ],
+        "premiere": false
+      },
+      "dcf16b675d6bc81b23aa": {
+        "title": "ВЕСЕЛАЯ ВДОВА",
+        "url": "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
+        "dates": [
+          "03.01.2027"
+        ],
+        "premiere": false
+      },
+      "6ba7919cf9a044bbf737": {
+        "title": "ЗОЛУШКА",
+        "url": "https://mosoperetta.ru/repertuar/zolushka2/",
+        "dates": [],
+        "premiere": false
+      },
+      "6d49c1157c9e75578d19": {
+        "title": "КАПРИЗ ИМПЕРАТРИЦЫ",
+        "url": "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "a3d13ccbf6dbbc959761": {
+        "title": "КОРОЛЕВА ЧАРДАША",
+        "url": "https://mosoperetta.ru/repertuar/koroleva-chardasha-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "054b501eece0dfda8b45": {
+        "title": "КОРОЛЬ АРТУР",
+        "url": "https://mosoperetta.ru/repertuar/korol-artur-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "d5f02ebeeb9af7f9777e": {
+        "title": "КУРТИЗАНКА",
+        "url": "https://mosoperetta.ru/repertuar/kurtizanka-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "1298a9559a201f4b4067": {
+        "title": "МИСТЕР ИКС",
+        "url": "https://mosoperetta.ru/repertuar/mister-iks-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "123e1b52ac4acbaf62a6": {
+        "title": "РОМЕО VS ДЖУЛЬЕТТА",
+        "url": "https://mosoperetta.ru/repertuar/romeo-vs-dzhuletta-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "1e6bdf2e58068c49fe41": {
+        "title": "СОБАКА НА СЕНЕ",
+        "url": "https://mosoperetta.ru/repertuar/sobaka-na-sene-2/",
+        "dates": [],
+        "premiere": false
+      },
+      "d7227c7c4dc150f11b90": {
+        "title": "ФИАЛКА МОНМАРТРА",
+        "url": "https://mosoperetta.ru/repertuar/fialka-monmartra-2/",
+        "dates": [],
+        "premiere": false
+      }
+    }
+  },
+  "checked_at": "2026-12-14T18:20:49.106891+00:00"
+}
