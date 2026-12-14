@@ -22,42 +22,40 @@ class TelegramNotifier:
             data = await response.json(content_type=None)
 
             if response.status != 200 or not data.get("ok"):
-                raise RuntimeError(f"Telegram API error: {data}")
+                raise RuntimeError(
+                    f"Telegram API error: {data}"
+                )
 
             return data.get("result")
 
+    async def send_to(self, chat_id: str, text: str) -> None:
+        result = await self._request(
+            "sendMessage",
+            json={
+                "chat_id": str(chat_id),
+                "text": text,
+                "parse_mode": "HTML",
+                "disable_web_page_preview": True,
+            },
+        )
 
+        returned_chat = result.get("chat", {})
+        returned_chat_id = str(returned_chat.get("id", ""))
+        sender = result.get("from", {})
 
-async def send_to(self, chat_id: str, text: str) -> None:
-    result = await self._request(
-        "sendMessage",
-        json={
-            "chat_id": str(chat_id),
-            "text": text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": True,
-        },
-    )
-
-    returned_chat = result.get("chat", {})
-    returned_chat_id = str(returned_chat.get("id", ""))
-    sender = result.get("from", {})
-
-    logger.info(
-        "TELEGRAM DELIVERY CHECK | "
-        "message_id=%s | "
-        "requested_chat_matches=%s | "
-        "chat_type=%s | "
-        "bot_username=%s | "
-        "date=%s",
-        result.get("message_id"),
-        returned_chat_id == str(chat_id),
-        returned_chat.get("type"),
-        sender.get("username"),
-        result.get("date"),
-    )
-
-
+        logger.info(
+            "TELEGRAM DELIVERY CHECK | "
+            "message_id=%s | "
+            "requested_chat_matches=%s | "
+            "chat_type=%s | "
+            "bot_username=%s | "
+            "date=%s",
+            result.get("message_id"),
+            returned_chat_id == str(chat_id),
+            returned_chat.get("type"),
+            sender.get("username"),
+            result.get("date"),
+        )
 
     async def send(self, text: str) -> None:
         await self.send_to(self.chat_id, text)
@@ -109,6 +107,8 @@ def event_message(event: dict) -> str:
         lines.append(f"Дата: {date}")
 
     if url:
-        lines.append(f'<a href="{url}">Открыть на сайте театра</a>')
+        lines.append(
+            f'<a href="{url}">Открыть на сайте театра</a>'
+        )
 
     return "\n".join(lines)
