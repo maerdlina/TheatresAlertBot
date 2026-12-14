@@ -840,31 +840,31 @@
       }
     }
   },
-  "checked_at": "2026-12-14T18:35:01.621258+00:00",
+  "checked_at": "2026-12-14T18:38:45.929921+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
-      "error": "401, message='Unauthorized', url='https://www.bolshoi.ru/afisha/'",
-      "checked_at": "2026-12-14T18:35:00.364204+00:00"
+      "error": "401, message='Unauthorized', url='https://bolshoi.ru/timetable/all'",
+      "checked_at": "2026-12-14T18:38:45.383319+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
       "status": "ok",
       "events_count": 51,
-      "checked_at": "2026-12-14T18:35:00.659440+00:00"
+      "checked_at": "2026-12-14T18:38:45.787367+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
       "events_count": 45,
-      "checked_at": "2026-12-14T18:35:00.739040+00:00"
+      "checked_at": "2026-12-14T18:38:45.909251+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
       "events_count": 28,
-      "checked_at": "2026-12-14T18:35:00.752485+00:00"
+      "checked_at": "2026-12-14T18:38:45.929840+00:00"
     }
   }
 }
