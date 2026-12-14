@@ -11,7 +11,7 @@ THEATRES = [
     Theatre(
         key="bolshoi",
         name="Большой театр",
-        url="https://www.bolshoi.ru/afisha/",
+        url="https://bolshoi.ru/timetable/all",
         parser="generic",
     ),
     Theatre(
