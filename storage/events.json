@@ -672,9 +672,9 @@
         ],
         "premiere": false
       },
-      "f1ce7549acc32bf59b7d": {
+      "28bb0621359d9a5e52b6": {
         "title": "КНЯЗЬ СЕРЕБРЯНЫЙ",
-        "url": "https://mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
+        "url": "https://www.mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
         "dates": [
           "04.01.2027"
         ],
@@ -688,9 +688,9 @@
         ],
         "premiere": false
       },
-      "530d446c0e4e9e339512": {
+      "827210da39bdc1254ef4": {
         "title": "ЛЕТУЧАЯ МЫШЬ",
-        "url": "https://mosoperetta.ru/repertuar/letuchaya-mysh-2/",
+        "url": "https://www.mosoperetta.ru/repertuar/letuchaya-mysh-2/",
         "dates": [
           "07.01.2027"
         ],
@@ -704,9 +704,9 @@
         ],
         "premiere": false
       },
-      "e108b02ed407e29e2f8f": {
+      "d0acddde407abd1ca398": {
         "title": "ДЖЕЙН ЭЙР",
-        "url": "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
+        "url": "https://www.mosoperetta.ru/repertuar/dzhejn-ejr-2/",
         "dates": [
           "08.01.2027"
         ],
@@ -720,9 +720,9 @@
         ],
         "premiere": false
       },
-      "ac288ca9978d4d5bc5c4": {
+      "4317f1fd55767f088251": {
         "title": "СЕРДЦЕ ФРАНКЕНШТЕЙНА",
-        "url": "https://mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
+        "url": "https://www.mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
         "dates": [
           "10.01.2027"
         ],
@@ -736,11 +736,27 @@
         ],
         "premiere": false
       },
+      "bd6682204661724f688c": {
+        "title": "ВЕСЕЛАЯ ВДОВА",
+        "url": "https://www.mosoperetta.ru/repertuar/veselaya-vdova-2/",
+        "dates": [
+          "03.01.2027"
+        ],
+        "premiere": false
+      },
       "dcf16b675d6bc81b23aa": {
         "title": "ВЕСЕЛАЯ ВДОВА",
         "url": "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
         "dates": [
           "03.01.2027"
+        ],
+        "premiere": false
+      },
+      "e108b02ed407e29e2f8f": {
+        "title": "ДЖЕЙН ЭЙР",
+        "url": "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
+        "dates": [
+          "08.01.2027"
         ],
         "premiere": false
       },
@@ -754,6 +770,14 @@
         "title": "КАПРИЗ ИМПЕРАТРИЦЫ",
         "url": "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
         "dates": [],
+        "premiere": false
+      },
+      "f1ce7549acc32bf59b7d": {
+        "title": "КНЯЗЬ СЕРЕБРЯНЫЙ",
+        "url": "https://mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
+        "dates": [
+          "04.01.2027"
+        ],
         "premiere": false
       },
       "a3d13ccbf6dbbc959761": {
@@ -774,6 +798,14 @@
         "dates": [],
         "premiere": false
       },
+      "530d446c0e4e9e339512": {
+        "title": "ЛЕТУЧАЯ МЫШЬ",
+        "url": "https://mosoperetta.ru/repertuar/letuchaya-mysh-2/",
+        "dates": [
+          "07.01.2027"
+        ],
+        "premiere": false
+      },
       "1298a9559a201f4b4067": {
         "title": "МИСТЕР ИКС",
         "url": "https://mosoperetta.ru/repertuar/mister-iks-2/",
@@ -784,6 +816,14 @@
         "title": "РОМЕО VS ДЖУЛЬЕТТА",
         "url": "https://mosoperetta.ru/repertuar/romeo-vs-dzhuletta-2/",
         "dates": [],
+        "premiere": false
+      },
+      "ac288ca9978d4d5bc5c4": {
+        "title": "СЕРДЦЕ ФРАНКЕНШТЕЙНА",
+        "url": "https://mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
+        "dates": [
+          "10.01.2027"
+        ],
         "premiere": false
       },
       "1e6bdf2e58068c49fe41": {
@@ -800,31 +840,31 @@
       }
     }
   },
-  "checked_at": "2026-12-14T18:31:11.056173+00:00",
+  "checked_at": "2026-12-14T18:35:01.621258+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
       "error": "401, message='Unauthorized', url='https://www.bolshoi.ru/afisha/'",
-      "checked_at": "2026-12-14T18:31:10.583375+00:00"
+      "checked_at": "2026-12-14T18:35:00.364204+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
       "status": "ok",
       "events_count": 51,
-      "checked_at": "2026-12-14T18:31:10.935830+00:00"
+      "checked_at": "2026-12-14T18:35:00.659440+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
       "events_count": 45,
-      "checked_at": "2026-12-14T18:31:11.038436+00:00"
+      "checked_at": "2026-12-14T18:35:00.739040+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
-      "events_count": 23,
-      "checked_at": "2026-12-14T18:31:11.056075+00:00"
+      "events_count": 28,
+      "checked_at": "2026-12-14T18:35:00.752485+00:00"
     }
   }
 }
