@@ -27,28 +27,36 @@ class TelegramNotifier:
             return data.get("result")
 
 
-    async def send_to(self, chat_id: str, text: str) -> None:
-        result = await self._request(
-            "sendMessage",
-            json={
-                "chat_id": str(chat_id),
-                "text": text,
-                "parse_mode": "HTML",
-                "disable_web_page_preview": True,
-            },
-        )
 
-        returned_chat_id = str(
-            result.get("chat", {}).get("id", "")
-        )
+async def send_to(self, chat_id: str, text: str) -> None:
+    result = await self._request(
+        "sendMessage",
+        json={
+            "chat_id": str(chat_id),
+            "text": text,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": True,
+        },
+    )
 
-        logger.info(
-            "Telegram sendMessage подтверждён: "
-            "message_id=%s, chat_id_last4=%s, text_length=%s",
-            result.get("message_id"),
-            returned_chat_id[-4:],
-            len(text),
-        )
+    returned_chat = result.get("chat", {})
+    returned_chat_id = str(returned_chat.get("id", ""))
+    sender = result.get("from", {})
+
+    logger.info(
+        "TELEGRAM DELIVERY CHECK | "
+        "message_id=%s | "
+        "requested_chat_matches=%s | "
+        "chat_type=%s | "
+        "bot_username=%s | "
+        "date=%s",
+        result.get("message_id"),
+        returned_chat_id == str(chat_id),
+        returned_chat.get("type"),
+        sender.get("username"),
+        result.get("date"),
+    )
+
 
 
     async def send(self, text: str) -> None:
