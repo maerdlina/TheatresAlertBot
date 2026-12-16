@@ -152,21 +152,15 @@
         "dates": [],
         "premiere": true
       },
-      "825ff09845f821994613": {
-        "title": "В.А. Моцарт Волшебная флейта Опера в концертном исполнении 2 часа 50 минут (с одним антрактом)",
-        "url": "https://novayaopera.ru/plays/opera/volshebnaya-fleyta/",
+      "a238f22da153514849aa": {
+        "title": "Р. Вагнер Тристан и Изольда Музыкальная драма в трех действиях 4 часа 40 минут (с двумя антрактами)",
+        "url": "https://novayaopera.ru/plays/opera/tristan-i-izolda/",
         "dates": [],
         "premiere": false
       },
       "5ecb2a893f0f8863f528": {
         "title": "Состав",
         "url": "https://novayaopera.ru/playbill/",
-        "dates": [],
-        "premiere": false
-      },
-      "a238f22da153514849aa": {
-        "title": "Р. Вагнер Тристан и Изольда Музыкальная драма в трех действиях 4 часа 40 минут (с двумя антрактами)",
-        "url": "https://novayaopera.ru/plays/opera/tristan-i-izolda/",
         "dates": [],
         "premiere": false
       },
@@ -239,6 +233,12 @@
       "601550b7cd6b72e28bbc": {
         "title": "А.П. Бородин Князь Игорь Опера в двух действиях 3 часа 10 минут (с одним антрактом)",
         "url": "https://novayaopera.ru/plays/opera/knyaz-igor/",
+        "dates": [],
+        "premiere": false
+      },
+      "825ff09845f821994613": {
+        "title": "В.А. Моцарт Волшебная флейта Опера в концертном исполнении 2 часа 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/volshebnaya-fleyta/",
         "dates": [],
         "premiere": false
       },
@@ -345,18 +345,6 @@
       "dd684ff8bf134748efc0": {
         "title": "Гастроли в 2026 году",
         "url": "https://www.maly.ru/spectacle/tours?year=2026",
-        "dates": [],
-        "premiere": false
-      },
-      "cefcb5a48fe239d2e9f2": {
-        "title": "ГОРЕ ОТ УМА",
-        "url": "https://www.maly.ru/spectacle/view?name=goreotuma",
-        "dates": [],
-        "premiere": false
-      },
-      "2e7b9267c42747d1e536": {
-        "title": "ВИШНЁВЫЙ САД А.П. Чехов",
-        "url": "https://www.maly.ru/spectacle/view?name=cherry",
         "dates": [],
         "premiere": false
       },
@@ -621,6 +609,18 @@
         "url": "https://www.maly.ru/checkout/select-performance",
         "dates": [],
         "premiere": false
+      },
+      "cefcb5a48fe239d2e9f2": {
+        "title": "ГОРЕ ОТ УМА",
+        "url": "https://www.maly.ru/spectacle/view?name=goreotuma",
+        "dates": [],
+        "premiere": false
+      },
+      "2e7b9267c42747d1e536": {
+        "title": "ВИШНЁВЫЙ САД А.П. Чехов",
+        "url": "https://www.maly.ru/spectacle/view?name=cherry",
+        "dates": [],
+        "premiere": false
       }
     },
     "operetta": {
@@ -628,7 +628,8 @@
         "title": "ГРАФ ОРЛОВ",
         "url": "https://mosoperetta.ru/repertuar/graf-orlov1/",
         "dates": [
-          "16 Декабря 2026"
+          "16 Декабря 2026",
+          "17 Декабря 2026"
         ],
         "premiere": false
       },
@@ -656,27 +657,13 @@
           "04.01.2027",
           "07.01.2027",
           "08.01.2027",
+          "09.01.2027",
           "10.01.2027",
           "15 Декабря 2026",
           "16 Декабря 2026",
+          "17 Декабря 2026",
           "18 Декабря 2026",
           "19 Декабря 2026"
-        ],
-        "premiere": false
-      },
-      "cb57e62697844e8dd1ed": {
-        "title": "04.01.2027 14:00",
-        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5021&title=%D0%9A%D0%9D%D0%AF%D0%97%D0%AC+%D0%A1%D0%95%D0%A0%D0%95%D0%91%D0%A0%D0%AF%D0%9D%D0%AB%D0%99",
-        "dates": [
-          "04.01.2027"
-        ],
-        "premiere": false
-      },
-      "f1ce7549acc32bf59b7d": {
-        "title": "КНЯЗЬ СЕРЕБРЯНЫЙ",
-        "url": "https://mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
-        "dates": [
-          "04.01.2027"
         ],
         "premiere": false
       },
@@ -709,6 +696,30 @@
         "url": "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
         "dates": [
           "08.01.2027"
+        ],
+        "premiere": false
+      },
+      "7f5ce120e619fe59d877": {
+        "title": "09.01.2027 13:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5031&title=%D0%9A%D0%9E%D0%A0%D0%9E%D0%9B%D0%95%D0%92%D0%90+%D0%A7%D0%90%D0%A0%D0%94%D0%90%D0%A8%D0%90",
+        "dates": [
+          "09.01.2027"
+        ],
+        "premiere": false
+      },
+      "a3d13ccbf6dbbc959761": {
+        "title": "КОРОЛЕВА ЧАРДАША",
+        "url": "https://mosoperetta.ru/repertuar/koroleva-chardasha-2/",
+        "dates": [
+          "09.01.2027"
+        ],
+        "premiere": false
+      },
+      "07668ec939c2e46d7fe4": {
+        "title": "09.01.2027 19:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5032&title=%D0%9A%D0%9E%D0%A0%D0%9E%D0%9B%D0%95%D0%92%D0%90+%D0%A7%D0%90%D0%A0%D0%94%D0%90%D0%A8%D0%90",
+        "dates": [
+          "09.01.2027"
         ],
         "premiere": false
       },
@@ -756,10 +767,12 @@
         "dates": [],
         "premiere": false
       },
-      "a3d13ccbf6dbbc959761": {
-        "title": "КОРОЛЕВА ЧАРДАША",
-        "url": "https://mosoperetta.ru/repertuar/koroleva-chardasha-2/",
-        "dates": [],
+      "f1ce7549acc32bf59b7d": {
+        "title": "КНЯЗЬ СЕРЕБРЯНЫЙ",
+        "url": "https://mosoperetta.ru/repertuar/knyaz-serebryanyj-2/",
+        "dates": [
+          "04.01.2027"
+        ],
         "premiere": false
       },
       "054b501eece0dfda8b45": {
@@ -796,6 +809,14 @@
         "title": "ФИАЛКА МОНМАРТРА",
         "url": "https://mosoperetta.ru/repertuar/fialka-monmartra-2/",
         "dates": [],
+        "premiere": false
+      },
+      "cb57e62697844e8dd1ed": {
+        "title": "04.01.2027 14:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5021&title=%D0%9A%D0%9D%D0%AF%D0%97%D0%AC+%D0%A1%D0%95%D0%A0%D0%95%D0%91%D0%A0%D0%AF%D0%9D%D0%AB%D0%99",
+        "dates": [
+          "04.01.2027"
+        ],
         "premiere": false
       },
       "28bb0621359d9a5e52b6": {
@@ -840,31 +861,31 @@
       }
     }
   },
-  "checked_at": "2026-12-15T14:48:40.421104+00:00",
+  "checked_at": "2026-12-16T07:05:25.998094+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
       "error": "401, message='Unauthorized', url='https://bolshoi.ru/timetable/all'",
-      "checked_at": "2026-12-15T14:48:40.025576+00:00"
+      "checked_at": "2026-12-16T07:05:24.372981+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
       "status": "ok",
       "events_count": 51,
-      "checked_at": "2026-12-15T14:48:40.325896+00:00"
+      "checked_at": "2026-12-16T07:05:24.571520+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
-      "events_count": 45,
-      "checked_at": "2026-12-15T14:48:40.407384+00:00"
+      "events_count": 43,
+      "checked_at": "2026-12-16T07:05:24.624116+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
-      "events_count": 23,
-      "checked_at": "2026-12-15T14:48:40.421016+00:00"
+      "events_count": 24,
+      "checked_at": "2026-12-16T07:05:24.633815+00:00"
     }
   }
 }
