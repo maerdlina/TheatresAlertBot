@@ -629,7 +629,8 @@
         "url": "https://mosoperetta.ru/repertuar/graf-orlov1/",
         "dates": [
           "16 Декабря 2026",
-          "17 Декабря 2026"
+          "17 Декабря 2026",
+          "18 Декабря 2026"
         ],
         "premiere": false
       },
@@ -655,6 +656,7 @@
         "dates": [
           "03.01.2027",
           "04.01.2027",
+          "06.01.2027",
           "07.01.2027",
           "08.01.2027",
           "09.01.2027",
@@ -664,6 +666,22 @@
           "17 Декабря 2026",
           "18 Декабря 2026",
           "19 Декабря 2026"
+        ],
+        "premiere": false
+      },
+      "cb24e019c2b4aa26372a": {
+        "title": "06.01.2027 19:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5026&title=%D0%9A%D0%90%D0%9F%D0%A0%D0%98%D0%97+%D0%98%D0%9C%D0%9F%D0%95%D0%A0%D0%90%D0%A2%D0%A0%D0%98%D0%A6%D0%AB",
+        "dates": [
+          "06.01.2027"
+        ],
+        "premiere": false
+      },
+      "6d49c1157c9e75578d19": {
+        "title": "КАПРИЗ ИМПЕРАТРИЦЫ",
+        "url": "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
+        "dates": [
+          "06.01.2027"
         ],
         "premiere": false
       },
@@ -739,9 +757,9 @@
         ],
         "premiere": false
       },
-      "fc145fb944683322f8f8": {
-        "title": "03.01.2027 18:00",
-        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5037&title=%D0%92%D0%95%D0%A1%D0%95%D0%9B%D0%90%D0%AF+%D0%92%D0%94%D0%9E%D0%92%D0%90",
+      "5eefc2c796fcdc1304a6": {
+        "title": "03.01.2027 13:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5036&title=%D0%92%D0%95%D0%A1%D0%95%D0%9B%D0%90%D0%AF+%D0%92%D0%94%D0%9E%D0%92%D0%90",
         "dates": [
           "03.01.2027"
         ],
@@ -755,15 +773,17 @@
         ],
         "premiere": false
       },
+      "fc145fb944683322f8f8": {
+        "title": "03.01.2027 18:00",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5037&title=%D0%92%D0%95%D0%A1%D0%95%D0%9B%D0%90%D0%AF+%D0%92%D0%94%D0%9E%D0%92%D0%90",
+        "dates": [
+          "03.01.2027"
+        ],
+        "premiere": false
+      },
       "6ba7919cf9a044bbf737": {
         "title": "ЗОЛУШКА",
         "url": "https://mosoperetta.ru/repertuar/zolushka2/",
-        "dates": [],
-        "premiere": false
-      },
-      "6d49c1157c9e75578d19": {
-        "title": "КАПРИЗ ИМПЕРАТРИЦЫ",
-        "url": "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
         "dates": [],
         "premiere": false
       },
@@ -861,31 +881,31 @@
       }
     }
   },
-  "checked_at": "2026-12-16T07:13:34.274272+00:00",
+  "checked_at": "2026-12-16T17:58:28.698417+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
       "error": "401, message='Unauthorized', url='https://bolshoi.ru/timetable/all'",
-      "checked_at": "2026-12-16T07:13:34.103199+00:00"
+      "checked_at": "2026-12-16T17:58:27.654961+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
-      "status": "error",
-      "error": "",
-      "checked_at": "2026-12-16T07:13:34.103894+00:00"
+      "status": "ok",
+      "events_count": 51,
+      "checked_at": "2026-12-16T17:58:27.947701+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
       "events_count": 43,
-      "checked_at": "2026-12-16T07:13:34.261788+00:00"
+      "checked_at": "2026-12-16T17:58:28.023544+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
-      "events_count": 24,
-      "checked_at": "2026-12-16T07:13:34.274205+00:00"
+      "events_count": 26,
+      "checked_at": "2026-12-16T17:58:28.037833+00:00"
     }
   }
 }
