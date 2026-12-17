@@ -152,21 +152,15 @@
         "dates": [],
         "premiere": true
       },
-      "a238f22da153514849aa": {
-        "title": "Р. Вагнер Тристан и Изольда Музыкальная драма в трех действиях 4 часа 40 минут (с двумя антрактами)",
-        "url": "https://novayaopera.ru/plays/opera/tristan-i-izolda/",
+      "09239ef6fa1724277c27": {
+        "title": "Дж. Россини Севильский цирюльник Комическая опера в двух действиях 2 часа 50 минут (с одним антрактом)",
+        "url": "https://novayaopera.ru/plays/opera/sevilskiy-tsiryulnik/",
         "dates": [],
         "premiere": false
       },
       "5ecb2a893f0f8863f528": {
         "title": "Состав",
         "url": "https://novayaopera.ru/playbill/",
-        "dates": [],
-        "premiere": false
-      },
-      "09239ef6fa1724277c27": {
-        "title": "Дж. Россини Севильский цирюльник Комическая опера в двух действиях 2 часа 50 минут (с одним антрактом)",
-        "url": "https://novayaopera.ru/plays/opera/sevilskiy-tsiryulnik/",
         "dates": [],
         "premiere": false
       },
@@ -239,6 +233,12 @@
       "825ff09845f821994613": {
         "title": "В.А. Моцарт Волшебная флейта Опера в концертном исполнении 2 часа 50 минут (с одним антрактом)",
         "url": "https://novayaopera.ru/plays/opera/volshebnaya-fleyta/",
+        "dates": [],
+        "premiere": false
+      },
+      "a238f22da153514849aa": {
+        "title": "Р. Вагнер Тристан и Изольда Музыкальная драма в трех действиях 4 часа 40 минут (с двумя антрактами)",
+        "url": "https://novayaopera.ru/plays/opera/tristan-i-izolda/",
         "dates": [],
         "premiere": false
       },
@@ -881,31 +881,31 @@
       }
     }
   },
-  "checked_at": "2026-12-17T00:27:35.312364+00:00",
+  "checked_at": "2026-12-17T05:38:51.928587+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
       "error": "401, message='Unauthorized', url='https://bolshoi.ru/timetable/all'",
-      "checked_at": "2026-12-17T00:27:35.146128+00:00"
+      "checked_at": "2026-12-17T05:38:51.553934+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
-      "status": "error",
-      "error": "",
-      "checked_at": "2026-12-17T00:27:35.146774+00:00"
+      "status": "ok",
+      "events_count": 51,
+      "checked_at": "2026-12-17T05:38:51.840654+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
       "events_count": 41,
-      "checked_at": "2026-12-17T00:27:35.299319+00:00"
+      "checked_at": "2026-12-17T05:38:51.913840+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
       "events_count": 26,
-      "checked_at": "2026-12-17T00:27:35.312304+00:00"
+      "checked_at": "2026-12-17T05:38:51.928499+00:00"
     }
   }
 }
