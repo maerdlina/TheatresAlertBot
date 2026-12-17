@@ -630,7 +630,8 @@
         "dates": [
           "16 Декабря 2026",
           "17 Декабря 2026",
-          "18 Декабря 2026"
+          "18 Декабря 2026",
+          "19 Декабря 2026"
         ],
         "premiere": false
       },
@@ -646,6 +647,7 @@
         "title": "ВСЕ ДЕЛО В ШЛЯПКЕ",
         "url": "https://mosoperetta.ru/repertuar/vse-delo-v-shlyapke/",
         "dates": [
+          "18.12.2026",
           "19 Декабря 2026"
         ],
         "premiere": false
@@ -665,6 +667,7 @@
           "16 Декабря 2026",
           "17 Декабря 2026",
           "18 Декабря 2026",
+          "18.12.2026",
           "19 Декабря 2026"
         ],
         "premiere": false
@@ -781,6 +784,14 @@
         ],
         "premiere": false
       },
+      "e81a334cc75d0a24743f": {
+        "title": "18.12.2026 19:30",
+        "url": "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5067&title=%D0%92%D0%A1%D0%95+%D0%94%D0%95%D0%9B%D0%9E+%D0%92+%D0%A8%D0%9B%D0%AF%D0%9F%D0%9A%D0%95",
+        "dates": [
+          "18.12.2026"
+        ],
+        "premiere": false
+      },
       "6ba7919cf9a044bbf737": {
         "title": "ЗОЛУШКА",
         "url": "https://mosoperetta.ru/repertuar/zolushka2/",
@@ -881,31 +892,31 @@
       }
     }
   },
-  "checked_at": "2026-12-17T13:35:56.181641+00:00",
+  "checked_at": "2026-12-17T18:48:03.340363+00:00",
   "theatre_status": {
     "bolshoi": {
       "name": "Большой театр",
       "status": "error",
       "error": "401, message='Unauthorized', url='https://bolshoi.ru/timetable/all'",
-      "checked_at": "2026-12-17T13:35:55.746456+00:00"
+      "checked_at": "2026-12-17T18:48:02.093844+00:00"
     },
     "novaya_opera": {
       "name": "Новая Опера",
-      "status": "ok",
-      "events_count": 51,
-      "checked_at": "2026-12-17T13:35:56.082670+00:00"
+      "status": "error",
+      "error": "",
+      "checked_at": "2026-12-17T18:48:02.094415+00:00"
     },
     "maly": {
       "name": "Малый театр",
       "status": "ok",
       "events_count": 41,
-      "checked_at": "2026-12-17T13:35:56.166102+00:00"
+      "checked_at": "2026-12-17T18:48:02.247834+00:00"
     },
     "operetta": {
       "name": "Московский театр оперетты",
       "status": "ok",
-      "events_count": 26,
-      "checked_at": "2026-12-17T13:35:56.181550+00:00"
+      "events_count": 27,
+      "checked_at": "2026-12-17T18:48:02.261439+00:00"
     }
   }
 }
